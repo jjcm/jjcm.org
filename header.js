@@ -10,4 +10,4 @@ const links = [
 ];
 siteHeader.innerHTML = `
 <a class="signature" href="/" aria-label="Jacob Joseph Cameron Miller · Work">${["Jacob", "Joseph", "Cameron", "Miller"].map((word) => word[0] + "<span><b>" + word.slice(1) + "&nbsp;</b></span>").join("")}</a>
-<div class="links">${links.map(([title, href]) => `<a href="${href}" ${sitePath === href ? 'aria-current="page"' : ""}>${title}</a>`).join("")}</div>`;
+<div class="links">${links.map(([title, href]) => `<a href="${href === "/art/" ? "/art/?v=2" : href}" ${sitePath === href ? 'aria-current="page"' : ""}>${title}</a>`).join("")}</div>`;

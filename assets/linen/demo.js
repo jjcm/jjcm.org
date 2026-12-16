@@ -2887,7 +2887,7 @@ void main() {
     .heroStage {
       position: relative;
       width: 100%;
-      aspect-ratio: 2 / 1;
+      aspect-ratio: 1.53 / 1;
       border: none;
       border-radius: 0;
       background: transparent;
@@ -3081,7 +3081,7 @@ void main() {
       return [NODE_LAYOUT.root, NODE_LAYOUT.pricing, NODE_LAYOUT.about];
     }
     _viewportPadding() {
-      return this._viewMode === "single" ? 0.06 : 0.08;
+      return this._viewMode === "single" ? 0.045 : 0.05;
     }
     /** Maps layout stage coords to on-screen coords (accounts for external CSS scale on :host). */
     _getStageDisplayScale() {
@@ -3111,7 +3111,7 @@ void main() {
       const sh = this._stage?.clientHeight || 1;
       const padX = sw * padding;
       const padY = sh * padding;
-      const reserve = Math.min(DOCK_RESERVE, sh * 0.16);
+      const reserve = Math.min(DOCK_RESERVE, sh * 0.23);
       const usableH = sh - reserve;
       const scale = Math.min(
         (sw - 2 * padX) / bounds.width,
@@ -3164,7 +3164,7 @@ void main() {
       this._viewMode = "all";
       const target = this._computeFitViewport(
         combinedBounds([NODE_LAYOUT.root, NODE_LAYOUT.pricing, NODE_LAYOUT.about]),
-        0.08
+        this._viewportPadding()
       );
       await this._animateViewport(target, 900);
     }

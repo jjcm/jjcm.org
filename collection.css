@@ -207,3 +207,66 @@ body:has(dialog[open]) {
     height: 22vw;
   }
 }
+
+.art .sky {
+  opacity: 0.52;
+}
+.art .sources {
+  display: none;
+}
+.art-strip {
+  display: flex;
+  gap: clamp(4px, 0.65vw, 12px);
+  margin-top: 32px;
+  max-width: 420px;
+}
+.art-strip a {
+  flex: 1;
+  min-width: 0;
+  opacity: 0.6;
+  transition: opacity 0.2s;
+  outline-offset: 3px;
+}
+.art-strip img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+}
+.art-strip a:is(:hover, :focus-visible, [aria-current]) {
+  opacity: 1;
+  outline: 1px solid var(--gold);
+}
+@media (min-width: 761px) {
+  .art nav {
+    height: min(57dvh, 610px);
+  }
+  .art nav a {
+    font-size: clamp(17px, 1.65vw, 27px);
+  }
+  .art section {
+    padding-top: 11vh;
+    padding-bottom: 9vh;
+  }
+  .art figure > a img {
+    height: 80dvh;
+    filter: drop-shadow(0 12px 26px #0008);
+  }
+}
+@media (max-width: 760px) {
+  .art section {
+    padding-block: 140px 16px;
+    gap: 12px;
+  }
+  .art .art-strip {
+    margin-top: 10px;
+    max-width: 240px;
+    gap: 9px;
+  }
+  .art .art-strip img {
+    aspect-ratio: 1;
+  }
+  .art figure > a img {
+    height: clamp(260px, calc(100dvh - 293px), 70dvh);
+  }
+}

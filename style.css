@@ -542,7 +542,8 @@ article h3 + p {
 }
 .demo iframe {
   aspect-ratio: 3/2;
-  border: 1px solid #41382b;
+  border: 0;
+  background: transparent;
 }
 .demo-actions,
 .iteration-controls {

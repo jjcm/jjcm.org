@@ -16,9 +16,9 @@ const roles = [
       <p>I wanted to see whether the same technique that changes the style of a photograph could take a wireframe and make it look like an existing product. I tried holding the prompt constant and changing only the reference screenshots. The same feature took on a different layout, typography, and visual style for each brand.</p>
       <p>That experiment shaped how I built Linen. A team with an established brand can start with screenshots. A designer starting from scratch can explore several directions in parallel, pick one, and use it as the reference for the rest of the site.</p>
       <figure class="demo">
-        <iframe loading="lazy" src="assets/linen/index.html" title="Linen design canvas showing a festival homepage, lineup, and schedule"></iframe>
+        <iframe loading="lazy" src="assets/linen/index.html?v=2" title="Linen design canvas showing a festival homepage, lineup, and schedule"></iframe>
         <figcaption>Try the canvas from our homepage. Select a page and switch between its design options.</figcaption>
-        <div class="demo-actions"><button type="button" id="replay">Replay demo</button><a href="assets/linen/index.html" target="_blank" rel="noopener">Open full size ↗</a></div>
+        <div class="demo-actions"><button type="button" id="replay">Replay demo</button><a href="assets/linen/index.html?v=2" target="_blank" rel="noopener">Open full size ↗</a></div>
       </figure>
       <h2>Building the company</h2>
       <p>As a solo founder I built the editor, the tools that turn a design into code, and the hosting service. I shared the results on Twitter. Our first 500 users came organically, and ten of them paid.</p>

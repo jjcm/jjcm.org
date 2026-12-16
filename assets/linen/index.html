@@ -6,10 +6,7 @@
     <title>Linen · Interactive canvas demo</title>
     <style>
       html {
-        color-scheme: dark;
-        background:
-          radial-gradient(#292a2b 0.7px, transparent 1px) center/12px 12px,
-          #101215;
+        background: transparent;
         font: 14px system-ui;
       }
       body {
@@ -24,9 +21,18 @@
         max-width: 1200px;
         margin: auto;
       }
-      @media(max-width:540px){body{zoom:.72;min-height:calc(100dvh / .72)}diffui-landing-canvas-hero{width:100%}}
+      @media (max-width: 540px) {
+        body {
+          zoom: 0.72;
+          min-height: calc(100dvh / 0.72);
+        }
+        diffui-landing-canvas-hero {
+          width: 100%;
+        }
+      }
     </style>
-    <script defer src="demo.js"></script>
+    <script>if (self === top) document.documentElement.style.background = "#080808";</script>
+    <script defer src="demo.js?v=2"></script>
   </head>
   <body>
     <diffui-landing-canvas-hero data-theme="dark"></diffui-landing-canvas-hero>

@@ -28,6 +28,6 @@ The Bing gallery uses the five original sports recordings from jjcm.org/videos/ 
 
 Run the server from the repository root so /projects/ and /art/ can share the header and styles. The live web server also maintains the legacy résumé, blog, and portfolio separately.
 
-The project archive includes screenshots of Makefaster, Firefighter, and Non.io. Mashup.fm is rendered from the [original Photoshop mockup](https://github.com/jjcm/mashupfm/tree/master/design). The SOPA Blackout screenshot uses the [original campaign source](https://github.com/jjcm/sopablackout). The Lama Rama video and artwork and the four pieces in the gallery come from Jacob’s existing site.
+The project archive includes screenshots of Makefaster, Firefighter, and Non.io. Mashup.fm is rendered from the [original Photoshop mockup](https://github.com/jjcm/mashupfm/tree/master/design). The SOPA Blackout screenshot uses the [original campaign source](https://github.com/jjcm/sopablackout). The Lama Rama video and artwork and the six pieces in the gallery come from Jacob’s existing site.
 
 The 12-page browser reader adapts the layered artwork and movement settings in the original [portfolio](https://jjcm.org/portfolio/). The illustration files are stored locally in assets/book. The reader supports mouse and touch. The native app’s narration is separate.

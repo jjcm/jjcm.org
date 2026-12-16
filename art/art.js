@@ -1,9 +1,9 @@
-const entries = [
+const works = [
   [
-    "fruity-center",
-    "Fruity Center",
-    "finished2",
-    "A bracelet on an outstretched arm in a patch of daisies",
+    "robot-ii",
+    "Robot II",
+    "robot2Large",
+    "A portrait with translucent circular displays projected across a mechanical jaw",
   ],
   [
     "bee-girl",
@@ -18,14 +18,33 @@ const entries = [
     "A profile emerging from crimson clouds and gold leaves",
   ],
   [
+    "robot-i",
+    "Robot I",
+    "robot1",
+    "A reclining figure with blue circuitry visible beneath the face",
+  ],
+  [
     "kaena",
     "Kaena",
     "kaenaLarge",
     "A suspended figure filled with blue and gold fragments",
   ],
-].map(([id, title, file, alt]) => ({
+  [
+    "fruity-center",
+    "Fruity Center",
+    "finished2",
+    "A bracelet on an outstretched arm in a patch of daisies",
+  ],
+];
+const entries = works.map(([id, title, file, alt]) => ({
   id,
   title,
-  image: "/assets/art/" + file + ".jpg",
   alt,
+  image: "/assets/art/" + file + ".jpg",
+  text: `<div class="art-strip" aria-label="Browse artwork">${works
+    .map(
+      ([key, name, src]) =>
+        `<a href="#${key}" aria-label="${name}" ${key === id ? 'aria-current="true"' : ""}><img src="/assets/art/${src}.jpg" alt=""></a>`,
+    )
+    .join("")}</div>`,
 }));
