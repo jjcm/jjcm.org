@@ -138,7 +138,7 @@ roles.forEach(({ id, age, title, role, dates, story }, i) => {
 });
 const sections = [...main.children];
 history.scrollRestoration = "manual";
-const initial = document.getElementById(location.hash.slice(1)) || sections[1];
+const initial = document.getElementById(location.hash.slice(1)) || sections[0];
 initial.scrollIntoView({ behavior: "instant" });
 document.fonts.ready.then(() => {
   if (Math.abs(initial.getBoundingClientRect().top) < 100)

@@ -1,6 +1,6 @@
 # Jacob Miller’s portfolio
 
-Serve this directory with `python3 -m http.server 8158 --bind 127.0.0.1` and open http://127.0.0.1:8158/. All image assets are local. Playing the keynote requires YouTube. The page opens on Figma. The anchors #linen, #figma, #atlassian, #microsoft, #navy and #opera open individual roles.
+Serve this directory with `python3 -m http.server 8158 --bind 127.0.0.1` and open http://127.0.0.1:8158/. All image assets are local. Playing the keynote requires YouTube. The page opens at the top of Linen. The anchors #linen, #figma, #atlassian, #microsoft, #navy and #opera open individual roles.
 
 Edit the timeline and portrait assignments in work.js. The illustrations come from the two standalone background images in the Linen design. Copy draws on [Jacob’s résumé](https://jjcm.org/resume/) and [portfolio](https://jjcm.org/portfolio/). The opera section uses Jacob’s account of working for San Diego Opera. The project images come from Linen’s City Jazz Festival demo, Jacob’s Bowtie screenshots and his Bing prototype recordings. The Figma keynote uses a click-to-load YouTube embed.
 
